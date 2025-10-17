@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Sample web page built with HTML5, accessibility, and SEO best practices">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Accessible HTML5 Page</title>
+</head>
+<body>
+
+  <!-- Header section -->
+  <header>
+    <h1>Welcome to My HTML5 Page</h1>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main content -->
+  <main>
+    <section id="about">
+      <h2>About</h2>
+      <p>This is a simple web page created using HTML5 semantic elements. It follows accessibility and SEO best practices by using clear structure and descriptive text.</p>
+    </section>
+
+    <section id="services">
+      <h2>Services</h2>
+      <article>
+        <h3>Web Development</h3>
+        <p>I create accessible and SEO-friendly websites using modern HTML5 practices.</p>
+      </article>
+      <article>
+        <h3>Training</h3>
+        <p>I also provide training on HTML, accessibility, and web standards for beginners.</p>
+      </article>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <h2>Contact</h2>
+    <address id="contact">
+      <p>Email: <a href="mailto:example@email.com">example@email.com</a></p>
+      <p>Phone: +254 700 000000</p>
+    </address>
+    <p>&copy; 2025 My Accessible HTML5 Page</p>
+  </footer>
+
+</body>
+</html>
